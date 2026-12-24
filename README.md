@@ -1,21 +1,12 @@
-# Delicias Urbanas — rediseño 2026
+![Delicias Urbanas](.github/cover.webp)
 
-Reimplementación mobile-first de la web pública de Delicias Urbanas. La producción estática se publica por GitHub Pages desde la rama main; el panel administrativo permanece local.
+# Delicias Urbanas
 
-## Fuente de verdad comercial
+La web de mi casa de comidas en Salta, Argentina. Muestra las promos, deja armar el pedido con sus opciones y lo manda listo por WhatsApp.
 
-Los datos operativos se tomaron de la web pública vigente al 25/09/2026:
+**[Ver el sitio](https://deliciasurbanas.com.ar)**
 
-- Dirección: Av. San Martín 532, Salta.
-- WhatsApp: +54 9 387 502-0884.
-- Horarios: lunes a sábado, 08:00–15:00 y 17:30–21:00.
-- Métodos: efectivo al retirar o transferencia / Mercado Pago.
-- Regla vigente: pedidos superiores a $15.000 requieren transferencia previa.
-- Alias: `deliciasurbanas13`.
-- Titular: Nahida Esther Leonor Zamar.
-- Catálogo inicial, precios, descripciones, categorías y personalizaciones: migrados de la configuración de la web vigente.
-
-Las fotografías stock históricas del catálogo se quitaron de `catalog.json` porque varias no representaban el producto. La web usa gráficas de marca específicas por producto/categoría hasta que se cargue una foto real correcta desde el panel.
+Está hecha con HTML, CSS y JavaScript, sin framework. Se publica con GitHub Pages desde `main`, y el catálogo se edita desde un panel que corre solo en local.
 
 ## Ejecutar en local
 
